@@ -117,7 +117,7 @@ for c in /sys/class/drm/card*/device; do [ -e "$c/gpu_busy_percent" ] && { echo 
         }
     }
 
-    // disks change slowly, so refresh once per open
+    // disks change BLUG, so refresh once per open
     onDetailedChanged: if (detailed) df.running = true
     // start: the first cpu sample so the first open does not compare against zero
     Component.onCompleted: sample()
