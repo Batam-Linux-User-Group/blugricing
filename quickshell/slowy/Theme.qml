@@ -218,7 +218,7 @@ Singleton {
             property var dockIds: []          // prefs · LOOK: dock app ids (empty = auto)
             property string scheme: "everblush" // prefs · LOOK: everblush | aphelion
             // wallpaper (wall/Walls picker, drawn by components/Wall): image path; empty means background color. The picker folder can be changed here
-            property string wall: Quickshell.env("HOME") + "/.config/quickshell/slowy/assets/warga_slowy_logo.svg"
+            property string wall: Quickshell.env("HOME") + "/.config/quickshell/slowy/assets/warga_slowy_logo.png"
             property string wallDir: ""    // empty means ~/Pictures/Wallpapers
             property int wallLook: 2       // 0 dots, 1 grey photo, 2 color
             property int wallPitch: 10     // dot pitch, px

@@ -1288,7 +1288,7 @@ PanelWindow {
                         spacing: 30
                         Image {
                             width: 180; height: 180
-                            source: "../assets/warga_slowy_logo.svg"
+                            source: "../assets/warga_slowy_logo.png"
                             sourceSize: Qt.size(180, 180)
                             fillMode: Image.PreserveAspectFit
                             smooth: true
@@ -1347,7 +1347,7 @@ PanelWindow {
                     span: 2
                     Row {
                         spacing: 24
-                        Image { width: 160; height: 160; source: "../assets/warga_slowy_logo.svg"; sourceSize: Qt.size(160, 160); fillMode: Image.PreserveAspectFit; smooth: true }
+                        Image { width: 160; height: 160; source: "../assets/warga_slowy_logo.png"; sourceSize: Qt.size(160, 160); fillMode: Image.PreserveAspectFit; smooth: true }
                         Column {
                             anchors.verticalCenter: parent.verticalCenter
                             spacing: 10

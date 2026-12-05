@@ -61,7 +61,7 @@ PanelWindow {
                 anchors.centerIn: parent
                 width: Math.min(parent.width, parent.height) * 0.72
                 height: width
-                source: "../assets/warga_slowy_logo.svg"
+                source: "../assets/warga_slowy_logo.png"
                 sourceSize: Qt.size(width, height)
                 fillMode: Image.PreserveAspectFit
                 opacity: 0.10
