@@ -1,31 +1,10 @@
-[![join on discord](https://img.shields.io/badge/join_on_discord-5865F2?logo=discord&logoColor=white)](https://discord.gg/xkvjwsDrnx)
+[![join on discord](https://img.shields.io/badge/join_on_discord-5865F2?logo=discord&logoColor=white)](https://discord.gg/nTUBAPQ8q)
 
-![image](.github/banner.png)
+![BLUG Banner](.github/banner.png)
 
-![bar_slowy_1.png](.github/showcase/bar_slowy_1.png)
-![vdx_slowy_1.png](.github/showcase/vdx_slowy_1.png)
-
-| launcher    | keybinding |
-| -------- | ------- |
-| ![launcher](.github/showcase/launcher_1.png)<br> three configuration of launcher | ![keybinding](.github/showcase/keybindings.png) |
-
-| notification    | widget |
-| -------- | ------- |
-| ![notification](.github/showcase/push_notification.png)  | ![pomodoro](.github/showcase/widget.png) |
-
-| greetings    | configuration settings |
-| -------- | ------- |
-| ![greetings](.github/showcase/custom_greetings.png)  | ![config_settings](.github/showcase/config_settings.png)    |
-
-
-| file manager (Yazi)    | neovim |
-| -------- | ------- |
-| ![yazi](.github/showcase/yazi.png)  | ![config_settings](.github/showcase/neovim.png)    |
-
-
-**wallpaper changer**
-
-![wallpaper_change](.github/showcase/wallpaper_changer.png)
+| launcher ||
+| --- | --- |
+| ![launcher](.github/showcase/launcher_1.png) Three configurations of launcher |
 
 ## Requirements
 
@@ -35,7 +14,7 @@ Before installing this config, make sure your system has these:
 
 - A Linux distro with Wayland support (Arch Linux is the main target for the included installer)
 - [Hyprland](https://hyprland.org/) as your Wayland compositor
-- A working audio, network, and bluetooth setup
+- A working audio, network, and Bluetooth setup
 
 ### Dependencies
 
@@ -43,7 +22,7 @@ Before installing this config, make sure your system has these:
 - Python 3 (used by a few helper scripts)
 - PipeWire (for audio stuff)
 - NetworkManager (for network controls)
-- BlueZ / Bluetooth support (for bluetooth controls)
+- BlueZ / Bluetooth support (for Bluetooth controls)
 - Git (for cloning this repo)
 - curl (used by helper scripts and services)
 - libnotify (`notify-send` for notifications)
@@ -94,11 +73,11 @@ After installing everything, make sure the services you need are running, like N
 
 ## Installation
 
-1. Clone this repo:
+1. Clone this repository:
 
 ```bash
-git clone https://github.com/WargaSlowy/slowy-env.git
-cd slowy-env
+git clone https://github.com/Batam-Linux-User-Group/blugricing.git
+cd blugricing
 ```
 
 2. Install the requirements. On Arch Linux, you can use the included script:
@@ -122,14 +101,14 @@ ln -s "$(pwd)/quickshell/slowy" ~/.config/quickshell/slowy
 
 The main modifier key is `Super`.
 
-This repo also includes `hypr/user.lua`, which is loaded last and overrides some rice defaults. The table below lists the effective binds from the current config.
+This repo also includes `hypr/user.lua`, which is loaded last and overrides some rice defaults. The table below lists the keybindings configured in the repository.
 
 | Keybind | Action |
 | --- | --- |
 | `Super` (tap) | Open launcher |
 | `Super + Space` | Open launcher |
 | `Alt + Space` | Open settings |
-| `Super + Return` | Open terminal |
+| `Super + T` | Open terminal |
 | `Super + Alt + Return` | Open floating terminal |
 | `Super + B` | Open browser |
 | `Super + E` | Open Geany |
@@ -137,8 +116,6 @@ This repo also includes `hypr/user.lua`, which is loaded last and overrides some
 | `Super + V` | Open Neovim in terminal |
 | `Super + M` | Open ncmpcpp in floating terminal |
 | `Super + P` | Open audio settings |
-| `Super + T` | Open Telegram web |
-| `Super + W` | Open WhatsApp web |
 | `Super + Q` | Close active window |
 | `Super + Shift + Q` | Kill active window |
 | `Super + F` | Toggle fullscreen |
@@ -169,23 +146,30 @@ This repo also includes `hypr/user.lua`, which is loaded last and overrides some
 For the full picture, check `hypr/hyprland/keybinds.lua`, `hypr/variables.lua`, and `hypr/user.lua`.
 
 ## Font
+
 - Copyright 2024 The Doto Project Authors (https://github.com/oliverlalan/Doto)
 - Copyright 2016 The Space Mono Project Authors (https://github.com/googlefonts/spacemono)
 - Copyright 2016 Google Inc. & Colophon Foundry. Copyright 2017 Florian Karsten (https://github.com/floriankarsten/space-grotesk)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
+
 This license is copied below, and is also available with a FAQ at:
+
 https://openfontlicense.org
 
 Fonts used in this config can be found in [sddm/slowy/fonts](sddm/slowy/fonts).
 
-## Reference / inspiration / config used
+## Credits & References
 
-- This config is based on and inspired by [Nebelung-cloud/glyph-rice](https://github.com/Nebelung-cloud/glyph-rice)
-- Some bar called vdx are improved, which is base from [diominvd/vdx](https://github.com/diominvd/vdx)
-- Slowy bar inspired from cellestia, information [celestia-dots/shell](https://github.com/caelestia-dots/shell)
-- Icon: [igorfmoraes/Mignon-icon-theme](https://github.com/igorfmoraes/Mignon-icon-theme)
-- Colorscheme:
-    - [Everblush](https://github.com/everblush)
-    - [Aphelion from elenapan](https://github.com/elenapan/dotfiles)
+**BLUG (Batam Linux User Group)** is a customized Linux desktop configuration developed by the BLUG community, built upon and inspired by open-source projects.
 
+### Original project and references
+
+- [WargaSlowy / slowy-env](https://github.com/WargaSlowy/slowy-env) — Original project and primary foundation for BLUG.
+- [Nebelung-cloud / glyph-rice](https://github.com/Nebelung-cloud/glyph-rice) — Additional configuration reference and inspiration.
+- [diominvd / vdx](https://github.com/diominvd/vdx) — VDX bar implementation.
+- [Caelestia Shell](https://github.com/caelestia-dots/shell) — Bar design inspiration.
+- [Mignon Icon Theme](https://github.com/igorfmoraes/Mignon-icon-theme) — Application icons.
+- [Everblush](https://github.com/everblush) and [Aphelion](https://github.com/elenapan/dotfiles) — Color scheme references.
+
+BLUG is an independent customization. Original projects retain their respective licenses and copyrights.

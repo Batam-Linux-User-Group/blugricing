@@ -1,54 +1,54 @@
 # Contributing
 
-Thanks for wanting to help out with slowy-env. Contributions are welcome, whether it is a bug fix, a small improvement, or a new idea.
+Thanks for wanting to contribute to **BLUG**. Contributions are welcome, whether it is a bug fix, a small improvement, or a new idea.
 
 ## Getting started
 
-1. Fork the repo and clone your fork.
-2. Create a new branch for your change:
+1. Fork the repository and clone your fork.
+2. Create a new branch for your changes:
 
 ```bash
 git checkout -b your-branch-name
 ```
 
 3. Make your changes.
-4. Test what you changed on your setup.
+4. Test your changes on your setup.
 5. Open a pull request with a clear explanation.
 
-## Repo layout
+## Repository layout
 
-This repo has a few different parts:
+This repository contains several parts:
 
-- `quickshell/slowy/`: the main Quickshell config
-- `quickshell/slowy/term/`: terminal and app configs like Starship, cava, btop, fastfetch, kitty, and ghostty
-- `hypr/`: Hyprland config, including keybinds, variables, and local overrides in `hypr/user.lua`
+- `quickshell/slowy/`: the main Quickshell configuration
+- `quickshell/slowy/term/`: terminal and application configurations such as Starship, cava, btop, fastfetch, kitty, and ghostty
+- `hypr/`: Hyprland configuration, including keybindings, variables, and user overrides in `hypr/user.lua`
 - `sddm/slowy/`: SDDM theme files
-- `install.sh`: Arch Linux installer for requirements and config linking
-- `README.md`: main documentation for requirements, install steps, and keybinds
+- `install.sh`: Arch Linux installer for dependencies and configuration linking
+- `README.md`: main documentation for requirements, installation, and keybindings
 
 ## Working on changes
 
 - Keep changes focused and easy to review.
-- If you change the Quickshell config, test it with Quickshell on your system.
-- If you change Hyprland keybinds or behavior, update the keybind docs in `README.md`.
-- If you add or change dependencies, update `README.md` and `install.sh`.
-- If you change terminal/app configs in `quickshell/slowy/term/`, make sure the install/linking flow still makes sense.
+- If you modify the Quickshell configuration, test it with Quickshell on your system.
+- If you change Hyprland keybindings or behavior, update the keybinding documentation in `README.md`.
+- If you add or modify dependencies, update `README.md` and `install.sh`.
+- If you modify terminal or application configurations in `quickshell/slowy/term/`, make sure the installation and linking process still works.
 
 ## Pull requests
 
 - Write a clear pull request title and description.
-- Tell us what you changed and how you tested it.
-- Include screenshots or a short video for visible UI changes when possible.
-- Update docs when your change affects setup, requirements, or keybinds.
+- Explain what you changed and how you tested it.
+- Include screenshots or a short video for visible UI changes whenever possible.
+- Update documentation when your changes affect setup, requirements, or keybindings.
 
 ## Reporting issues
 
-If you found a bug or have an idea, open an issue. Please include:
+If you find a bug or have an idea, open an issue in the repository. Please include:
 
-- what you expected
-- what actually happened
-- your distro and setup
-- steps to reproduce it, if possible
-- logs, screenshots, or config details if they help
+- What you expected to happen
+- What actually happened
+- Your Linux distribution and setup
+- Steps to reproduce the issue, if possible
+- Logs, screenshots, or configuration details when relevant
 
-Thanks again for contributing.
+Thanks for helping improve BLUG!

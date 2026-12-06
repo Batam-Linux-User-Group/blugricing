@@ -9,7 +9,7 @@ require("cord").setup({
   buttons = {
     {
       label = 'View Repository',
-      url = 'https://slowy-portofolio-website.vercel.app/',
+      url = 'portofolio-new-neon.vercel.app',
     },
   }, -- Format string rendered when in terminal mode.
 })
